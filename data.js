@@ -1,6 +1,6 @@
 /* 自动生成，请勿手改。由 build_data.py / crawler.py 生成。*/
 window.DATA = {
-  "updated_at": "2026-12-19T20:44:52",
+  "updated_at": "2026-12-19T23:41:03",
   "industries": [
     "人工智能(软件)",
     "机器人",
@@ -14,6 +14,24 @@ window.DATA = {
     "低空经济(航空航天)"
   ],
   "items": [
+    {
+      "id": "auto_ce3f959b8f",
+      "title": "7年三次增资扩产，上海金山节余土地上“长”出跨国公司总部",
+      "summary": "7年三次增资扩产，上海金山节余土地上“长”出跨国公司总部",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XcHpGOXdvdDZFbTc5RkxEdm05MWhyMW9oeExoajF1OVdsbE5GSnk2Sjh5QVFsR3pxeVJKd1lmVmhKcldtLVp0ZWJsTjBNT1NQQ1Rsb0ptdEJiTnFRMEE?oc=5",
+      "source": "上观新闻",
+      "date": "2026-12-19",
+      "image": "",
+      "country": "跨国企业",
+      "industry": "",
+      "event_type": "地区总部",
+      "category": "investment",
+      "region": "上海市",
+      "province": "上海市",
+      "city": "上海市",
+      "is_jiangsu": false,
+      "is_nanjing": false
+    },
     {
       "id": "auto_c51743fd59",
       "title": "东盟香港经贸中心成立 搭建区域性经贸合作平台",
@@ -1167,10 +1185,10 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_70404ebed8",
+      "id": "auto_629501890f",
       "title": "进博会见证福建开放能级跃升——从“买全球”到“链全球”",
       "summary": "进博会见证福建开放能级跃升——从“买全球”到“链全球”",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwNmVUOUlhYjd1TGdPaGkzMFBseGtCbF85TTlQYzlsMDRCVUVOR0xSdFFqZk4xSHVZemxHQ1NPTHdFa0R2QnF5WnVQeFQxa2RiNmRmS1FFbGFoQWtwb3FBa3l2N19hdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NXzM5TTFoMHRwYzBGcHlvZjhhTG1jWnFrSWxiSHR1VXJfRXp1M1gyRVYxeHFUdGpKRzBPMTdmT2JvZmFkUFRNdl9xUFViNDRKeXdVSjJ0ZUlSdjl3SEtjdXBDWDkzd2xJbDNZcGRnUQ?oc=5",
       "source": "东南网",
       "date": "2026-12-03",
       "image": "",
@@ -2265,24 +2283,6 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_eb0ac053f0",
-      "title": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
-      "summary": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2VHZZMk9ZS3ViOGZnbXR4aEpwb2U2MFJSd2VfX0E1UlVPZktuWEpJVWtuVDVYZkhNVGZXbFEzc1NDY0xpSFBJZUItRXFxZkFQaUdTZnd3?oc=5",
-      "source": "QQ News",
-      "date": "2026-11-26",
-      "image": "",
-      "country": "跨国企业",
-      "industry": "智能制造装备",
-      "event_type": "投资落地",
-      "category": "investment",
-      "region": "上海市",
-      "province": "上海市",
-      "city": "上海市",
-      "is_jiangsu": false,
-      "is_nanjing": false
-    },
-    {
       "id": "auto_8f1078bbb9",
       "title": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
       "summary": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
@@ -2297,6 +2297,24 @@ window.DATA = {
       "region": "全国",
       "province": "",
       "city": "",
+      "is_jiangsu": false,
+      "is_nanjing": false
+    },
+    {
+      "id": "auto_eb0ac053f0",
+      "title": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
+      "summary": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2VHZZMk9ZS3ViOGZnbXR4aEpwb2U2MFJSd2VfX0E1UlVPZktuWEpJVWtuVDVYZkhNVGZXbFEzc1NDY0xpSFBJZUItRXFxZkFQaUdTZnd3?oc=5",
+      "source": "QQ News",
+      "date": "2026-11-26",
+      "image": "",
+      "country": "跨国企业",
+      "industry": "智能制造装备",
+      "event_type": "投资落地",
+      "category": "investment",
+      "region": "上海市",
+      "province": "上海市",
+      "city": "上海市",
       "is_jiangsu": false,
       "is_nanjing": false
     },
@@ -4749,10 +4767,10 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_26cff94d75",
+      "id": "auto_efe56143fc",
       "title": "欧亚企业为什么选择来重庆投资",
       "summary": "欧亚企业为什么选择来重庆投资",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5c295SHBZZkpMMVdiNE53OXZRaTd6S1loTVIyaG14NzVTbms3UVBaaXB6NE5Fd2pmU3FCNHJCYU11YjhTVTlmWnBzSDRwSUJJVnB5ZkhaY0Y0REtTNWxzVWlRYVlpb2x6ejZ3SzZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXU3U0lhM3JPbnoyY0lMSktpd0NBcTRHdS1PSjk1M183Y0QySUZVUS1pT1BYVnJMekc1aWVkZjBYR3hOd3hqcm44akgzMDJ3Y3g4N2JRdmhhQnNmNWRnaUFjY1Q5THo0dUdtN3VHbkhLeUhvVFZBQXI4T2Q0U2pVSkQwc1k1TmJMMmVEaDlxV0NSWHR4OGc?oc=5",
       "source": "七一网",
       "date": "2026-11-17",
       "image": "",
@@ -5141,24 +5159,6 @@ window.DATA = {
       "region": "全国",
       "province": "",
       "city": "",
-      "is_jiangsu": false,
-      "is_nanjing": false
-    },
-    {
-      "id": "auto_69583db61e",
-      "title": "2026年陕粤港澳活动周今起举行 陕西将在香港举办优势产业资本恳谈会",
-      "summary": "2026年陕粤港澳活动周今起举行 陕西将在香港举办优势产业资本恳谈会",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqbzNvQTdJYWdMcE9ydVNGN0d2RjdZMHJPLVpiV25kelRkell2MFFOTUpIcUF1Uy1od0FKUFRwYUg0cmRGelVjYjNnZXIwNGNMci1VcmtVOEM4cDFoeVE?oc=5",
-      "source": "华商网",
-      "date": "2026-11-16",
-      "image": "",
-      "country": "中国香港",
-      "industry": "",
-      "event_type": "论坛活动",
-      "category": "exchange",
-      "region": "陕西省",
-      "province": "陕西省",
-      "city": "西安市",
       "is_jiangsu": false,
       "is_nanjing": false
     },
