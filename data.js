@@ -1,6 +1,6 @@
 /* 自动生成，请勿手改。由 build_data.py / crawler.py 生成。*/
 window.DATA = {
-  "updated_at": "2026-12-30T21:00:28",
+  "updated_at": "2026-12-31T01:32:22",
   "industries": [
     "人工智能(软件)",
     "机器人",
@@ -15,10 +15,10 @@ window.DATA = {
   ],
   "items": [
     {
-      "id": "auto_5e379fef5e",
+      "id": "auto_0c44620d5b",
       "title": "玉溪推介会在万象举行 地方合作绽放新光彩",
       "summary": "玉溪推介会在万象举行 地方合作绽放新光彩",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRnZua3diU0YwbkwyUnBJTUtwRlQySW9PM1hNU3NiN0hQbzFvb3Rudi1HcXNXaURUaWlsTUZHaTdlQUxZZU8wVnMyN1pMQTJRT0tOeWp5d014UktLT1lEUTg3YVFHU19SNktKeVRFeVBaeG85aFhVaHd0aVkzQnJzWXdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkUmZsRy1xbkhLMXpHa1dfY2FnNXk5SUx1bGtObk8tVDRaTk85QlIwWUZ3ZmlhemxYS09fa09ERm9LWHJ5MmlvSkk3ekNJUW1ORkg3ZXItNzZlVjNtN1Zjc3dkQ3VjWUhjU0RreVVqVkU3azJBRmdlZHBn?oc=5",
       "source": "新华网",
       "date": "2026-12-30",
       "image": "",
@@ -73,7 +73,7 @@ window.DATA = {
       "title": "14GWh！这一小动力电池项目落户江苏镇江",
       "summary": "14GWh！这一小动力电池项目落户江苏镇江",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FMzVRNk95cmNqQ2gyYTljTzhlQXJaWlJqbDJWLUViRk5TSVRZelpaZlB5RjRZckpQMF80Y195MFVDNjhOTlBpVm5uMkNSU29Xa3ZiT0lGWXNKRGVtaExvYw?oc=5",
-      "source": "https://www.itdcw.com/",
+      "source": "itdcw.com",
       "date": "2026-12-29",
       "image": "",
       "country": "跨国企业",
@@ -321,24 +321,6 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_a560c4a60c",
-      "title": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
-      "summary": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15Q0FtUW5NQ2Jnekc0OUFZbjhBYXdPNEh4UE02S2diTEVLNGJuQ25WMktRTUVwaUpaVkVCa3p4NU9JYWx1QXJLbWVSZlJmdHFyOVE4X09yaG5aN1dxYkhWeTJDLU1vZkxY?oc=5",
-      "source": "紫牛新闻",
-      "date": "2026-12-24",
-      "image": "",
-      "country": "跨国企业",
-      "industry": "",
-      "event_type": "研发中心",
-      "category": "investment",
-      "region": "上海市",
-      "province": "上海市",
-      "city": "上海市",
-      "is_jiangsu": false,
-      "is_nanjing": false
-    },
-    {
       "id": "auto_95415a464a",
       "title": "“哪怕卖鸡蛋，也要去中国卖！”韩国时隔6年新增经济自由区，忠清南道次日在京招商",
       "summary": "“哪怕卖鸡蛋，也要去中国卖！”韩国时隔6年新增经济自由区，忠清南道次日在京招商",
@@ -389,6 +371,24 @@ window.DATA = {
       "region": "全国",
       "province": "",
       "city": "",
+      "is_jiangsu": false,
+      "is_nanjing": false
+    },
+    {
+      "id": "auto_0ee638cc46",
+      "title": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
+      "summary": "前10个月实际使用外资增11.8%，巨头们把总部、研发中心和首店留在上海",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRFFlbVNlMzZvZmo3TGdvTWs3UWpCTE1ULTE1M3ZKdlVBOE52Y3M1SEJfY0lyblRHOUUyZkZaMkJKYm9KWG9EWFAtbE5PUG9Yd3dTSEdnM1RwU1ZpZXF0Um5IbkoyMEJMeEVGZ3FMWUlua20zTllpUDRFYmFQMzA?oc=5",
+      "source": "上观",
+      "date": "2026-12-23",
+      "image": "",
+      "country": "跨国企业",
+      "industry": "",
+      "event_type": "研发中心",
+      "category": "investment",
+      "region": "上海市",
+      "province": "上海市",
+      "city": "上海市",
       "is_jiangsu": false,
       "is_nanjing": false
     },
@@ -1419,11 +1419,11 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_72e9640838",
+      "id": "auto_ba2a2ba449",
       "title": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
       "summary": "拓外资合作新机遇 广东外商投资企业（汕头）合作交流会举行",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CQWJmNXBBc2ptbDR1T3ZfUTk0MGM0TmNqeWl3WHM1dzg5dWJYdE1DUUJYMVdDUXVxTUZnbDhlTExEd0pIWFlDbGs5LWo4ZUE4Y1FQb2pn?oc=5",
-      "source": "QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BbExhUWprU0tHSlJyV01LdkxhNTdMZ1NvSDVqdlhHRkRyUEo5WEd3MGZOVlltcHotVU9Xdi1PQzV6enpzLWJ3MmZSZzdwR244N2c?oc=5",
+      "source": "搜狐网",
       "date": "2026-12-10",
       "image": "",
       "country": "跨国企业",
@@ -3075,24 +3075,6 @@ window.DATA = {
       "is_nanjing": false
     },
     {
-      "id": "auto_8f1078bbb9",
-      "title": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
-      "summary": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82NXJOQ19JWEpCOGFkbzItQzRQTDdYaFFOTERLX0NxU2R3ZlhlSEhtVE1Sa2x1VHV4M09hYy1yelk0MVJ6ck5jZ2hHV3NHdmpvUU8tdllFV3Y?oc=5",
-      "source": "Jiemian.com",
-      "date": "2026-11-26",
-      "image": "",
-      "country": "跨国企业",
-      "industry": "",
-      "event_type": "经贸洽谈",
-      "category": "exchange",
-      "region": "全国",
-      "province": "",
-      "city": "",
-      "is_jiangsu": false,
-      "is_nanjing": false
-    },
-    {
       "id": "auto_eb0ac053f0",
       "title": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
       "summary": "雷克萨斯独资工厂落地上海金山 二〇二七年投产",
@@ -3107,6 +3089,24 @@ window.DATA = {
       "region": "上海市",
       "province": "上海市",
       "city": "上海市",
+      "is_jiangsu": false,
+      "is_nanjing": false
+    },
+    {
+      "id": "auto_8f1078bbb9",
+      "title": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
+      "summary": "界面大局观 | 外资不是在撤离，是在换一种方式下注中国",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82NXJOQ19JWEpCOGFkbzItQzRQTDdYaFFOTERLX0NxU2R3ZlhlSEhtVE1Sa2x1VHV4M09hYy1yelk0MVJ6ck5jZ2hHV3NHdmpvUU8tdllFV3Y?oc=5",
+      "source": "Jiemian.com",
+      "date": "2026-11-26",
+      "image": "",
+      "country": "跨国企业",
+      "industry": "",
+      "event_type": "经贸洽谈",
+      "category": "exchange",
+      "region": "全国",
+      "province": "",
+      "city": "",
       "is_jiangsu": false,
       "is_nanjing": false
     },
